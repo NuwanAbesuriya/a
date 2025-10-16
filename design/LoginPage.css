@@ -1,0 +1,186 @@
+/* General Page Layout */
+.login-page {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Left Side Image */
+.login-image {
+  flex: 1;
+  background-image: url('https://img.freepik.com/premium-photo/back-side-construction-worker_974629-44139.jpg');
+  background-size: cover;
+  background-position: center;
+  min-width: 400px;
+}
+
+/* Right Side Form */
+.login-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 50px;
+  background: #fff;
+  box-shadow: -5px 0 25px rgba(0,0,0,0.1);
+}
+
+.login-form h2 {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #333;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.login-form input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+
+/* Password Eye Icon */
+.password-container {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #666;
+}
+
+/* Login Button */
+.login-button {
+  padding: 14px;
+  width: 100%;
+  background: #007bff;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  background: #0056b3;
+}
+
+/* Links */
+.registration-link,
+.forgot-password-link {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.registration-link a {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+/* Error Message */
+.error-message {
+  color: #e74c3c;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Professional Modal Card */
+.modal-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  animation: slideDown 0.3s ease-out;
+}
+
+.modal-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.modal-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Modal Buttons */
+.modal-buttons button {
+  margin: 10px 10px;
+  padding: 12px 22px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.modal-buttons button:hover {
+  background: #0056b3;
+}
+
+/* Cancel Button */
+.modal-cancel {
+  margin-top: 20px;
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Modal Slide Down Animation */
+@keyframes slideDown {
+  0% { transform: translateY(-30px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-page {
+    flex-direction: column;
+  }
+  .login-image {
+    width: 100%;
+    height: 250px;
+  }
+  .login-form {
+    padding: 40px 30px;
+  }
+  .modal-card {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
